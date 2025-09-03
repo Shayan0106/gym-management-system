@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public View</title>
+    <link rel="stylesheet" href="../index.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>GYM Public Records</h2>
+        
+        <div class="search-container">
+            <h3>Search for a Trainer</h3>
+            <input type="text" id="search-input" placeholder="Enter trainer's name">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <hr>
+
+        <div class="trainers-list-container">
+            <h3>Our Trainers</h3>
+            <div id="trainers-list">
+                </div>
+        </div>
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script>
+        // Your Firebase config
+        const firebaseConfig = {
+            apiKey: "AIzaSyBZBhaY9wtVUrqea6Xe77OPsvAzoaBb5I8",
+            authDomain: "gym-management-system-5a9b1.firebaseapp.com",
+            projectId: "gym-management-system-5a9b1",
+            storageBucket: "gym-management-system-5a9b1.firebasestorage.app",
+            messagingSenderId: "1012931721220",
+            appId: "1:1012931721220:web:598a66a2d41fe3391f9d51",
+            measurementId: "G-Q30KSKV7NC"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    <script src="user.js"></script>
+</body>
+</html>

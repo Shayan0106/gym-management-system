@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Dashboard</title>
+    <link rel="stylesheet" href="../index.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Member Dashboard</h2>
+        <div id="bill-receipts">
+            </div>
+        <hr>
+        <div id="notifications">
+            </div>
+        <button id="logout-btn">Log Out</button>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script>
+        // Your Firebase config
+        const firebaseConfig = {
+            apiKey: "AIzaSyBZBhaY9wtVUrqea6Xe77OPsvAzoaBb5I8",
+            authDomain: "gym-management-system-5a9b1.firebaseapp.com",
+            projectId: "gym-management-system-5a9b1",
+            storageBucket: "gym-management-system-5a9b1.firebasestorage.app",
+            messagingSenderId: "1012931721220",
+            appId: "1:1012931721220:web:598a66a2d41fe3391f9d51",
+            measurementId: "G-Q30KSKV7NC"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    <script src="member.js"></script>
+</body>
+</html>

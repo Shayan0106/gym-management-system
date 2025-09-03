@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../index.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Admin Dashboard</h2>
+        
+        <button id="logout-btn">Log Out</button>
+
+        <h3>Add New Member</h3>
+        <form id="add-member-form">
+            <div class="input-group">
+                <label for="memberName">Name:</label>
+                <input type="text" id="memberName" required>
+            </div>
+            <div class="input-group">
+                <label for="memberEmail">Email:</label>
+                <input type="email" id="memberEmail" required>
+            </div>
+            <div class="input-group">
+                <label for="memberPassword">Password:</label>
+                <input type="password" id="memberPassword" required>
+            </div>
+            <button type="submit">Add Member</button>
+        </form>
+
+        <hr>
+
+        <div class="members-table-container">
+            <h3>Existing Members</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="members-list">
+                    </tbody>
+            </table>
+        </div>
+
+        <hr>
+
+        <div class="billing-container">
+            <h3>Create a New Bill</h3>
+            <form id="create-bill-form">
+                <div class="input-group">
+                    <label for="billMemberSelect">Select Member:</label>
+                    <select id="billMemberSelect" required>
+                        </select>
+                </div>
+                <div class="input-group">
+                    <label for="feePackageSelect">Fee Package:</label>
+                    <select id="feePackageSelect" required>
+                        <option value="50">Basic ($50/month)</option>
+                        <option value="80">Standard ($80/month)</option>
+                        <option value="120">Premium ($120/month)</option>
+                    </select>
+                </div>
+                <button type="submit">Create Bill</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <h3>Edit Member Details</h3>
+            <form id="edit-form">
+                <input type="hidden" id="edit-member-id">
+                <div class="input-group">
+                    <label for="edit-name">Name:</label>
+                    <input type="text" id="edit-name" required>
+                </div>
+                <div class="input-group">
+                    <label for="edit-email">Email:</label>
+                    <input type="email" id="edit-email" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="submit" id="save-btn">Save Changes</button>
+                    <button type="button" id="cancel-btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script>
+        // Your Firebase config
+        const firebaseConfig = {
+            apiKey: "AIzaSyBZBhaY9wtVUrqea6Xe77OPsvAzoaBb5I8",
+            authDomain: "gym-management-system-5a9b1.firebaseapp.com",
+            projectId: "gym-management-system-5a9b1",
+            storageBucket: "gym-management-system-5a9b1.firebasestorage.app",
+            messagingSenderId: "1012931721220",
+            appId: "1:1012931721220:web:598a66a2d41fe3391f9d51",
+            measurementId: "G-Q30KSKV7NC"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYM Management System</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>GYM Management System</h2>
+        <form id="login-form">
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" required>
+            </div>
+            <button type="submit">Login</button>
+            <p id="error-message" class="error-message"></p>
+        </form>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<script>
+    // Your web app's Firebase configuration
+    // (This is the config you copied from the Firebase console)
+    const firebaseConfig = {
+      apiKey: "AIzaSyBZBhaY9wtVUrqea6Xe77OPsvAzoaBb5I8",
+      authDomain: "gym-management-system-5a9b1.firebaseapp.com",
+      projectId: "gym-management-system-5a9b1",
+      storageBucket: "gym-management-system-5a9b1.firebasestorage.app",
+      messagingSenderId: "1012931721220",
+      appId: "1:1012931721220:web:598a66a2d41fe3391f9d51",
+      measurementId: "G-Q30KSKV7NC"
+    };
+
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+</script>
+
+    <script src="index.js"></script>
+</body>
+</html>
