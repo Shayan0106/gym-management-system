@@ -7,70 +7,75 @@
     <link rel="stylesheet" href="../index.css">
 </head>
 <body>
-    <div class="dashboard-container">
-        <h2>Admin Dashboard</h2>
+
+    <div class="page-container">
         
-        <button id="logout-btn">Log Out</button>
+        <div class="main-content">
+            <div class="dashboard-container">
+                <h2>Admin Dashboard</h2>
+                <button id="logout-btn">Log Out</button>
 
-        <h3>Add New Member</h3>
-        <form id="add-member-form">
-            <div class="input-group">
-                <label for="memberName">Name:</label>
-                <input type="text" id="memberName" required>
-            </div>
-            <div class="input-group">
-                <label for="memberEmail">Email:</label>
-                <input type="email" id="memberEmail" required>
-            </div>
-            <div class="input-group">
-                <label for="memberPassword">Password:</label>
-                <input type="password" id="memberPassword" required>
-            </div>
-            <button type="submit">Add Member</button>
-        </form>
+                <hr>
 
-        <hr>
+                <h3>Add New Member</h3>
+                <form id="add-member-form">
+                    <div class="input-group">
+                        <label for="memberName">Name:</label>
+                        <input type="text" id="memberName" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="memberEmail">Email:</label>
+                        <input type="email" id="memberEmail" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="memberPassword">Password:</label>
+                        <input type="password" id="memberPassword" required>
+                    </div>
+                    <button type="submit">Add Member</button>
+                </form>
 
-        <div class="members-table-container">
-            <h3>Existing Members</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Name</th>
-                        <th>Email</th>
-                        <th>Actions</th>
-                    </tr>
-                </thead>
-                <tbody id="members-list">
-                    </tbody>
-            </table>
+                <hr>
+
+                <div class="members-table-container">
+                    <h3>Existing Members</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="members-list">
+                            </tbody>
+                    </table>
+                </div>
+
+                <hr>
+
+                <div class="billing-container">
+                    <h3>Create a New Bill</h3>
+                    <form id="create-bill-form">
+                        <div class="input-group">
+                            <label for="billMemberSelect">Select Member:</label>
+                            <select id="billMemberSelect" required>
+                                </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="feePackageSelect">Fee Package:</label>
+                            <select id="feePackageSelect" required>
+                                <option value="50">Basic ($50/month)</option>
+                                <option value="80">Standard ($80/month)</option>
+                                <option value="120">Premium ($120/month)</option>
+                            </select>
+                        </div>
+                        <button type="submit">Create Bill</button>
+                    </form>
+                </div>
+            </div>
         </div>
 
-        <hr>
-
-        <div class="billing-container">
-            <h3>Create a New Bill</h3>
-            <form id="create-bill-form">
-                <div class="input-group">
-                    <label for="billMemberSelect">Select Member:</label>
-                    <select id="billMemberSelect" required>
-                        </select>
-                </div>
-                <div class="input-group">
-                    <label for="feePackageSelect">Fee Package:</label>
-                    <select id="feePackageSelect" required>
-                        <option value="50">Basic ($50/month)</option>
-                        <option value="80">Standard ($80/month)</option>
-                        <option value="120">Premium ($120/month)</option>
-                    </select>
-                </div>
-                <button type="submit">Create Bill</button>
-            </form>
-        </div>
-    </div>
-
-    <div id="edit-modal" class="modal">
-        <div class="modal-content">
+        <div class="edit-panel">
             <h3>Edit Member Details</h3>
             <form id="edit-form">
                 <input type="hidden" id="edit-member-id">
@@ -88,6 +93,7 @@
                 </div>
             </form>
         </div>
+
     </div>
 
     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
